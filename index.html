@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Generator Prompt AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+<div class="settingBox">
+
+<h3>⚙️ Pengaturan Prompt</h3>
+
+<label>Model AI</label>
+
+<select id="aiModel">
+
+<option value="gemini">Gemini AI</option>
+
+<option value="midjourney">Midjourney</option>
+
+<option value="flux">FLUX</option>
+
+<option value="stable">Stable Diffusion XL</option>
+
+<option value="dalle">DALL·E</option>
+
+</select>
+
+<label>Style Prompt</label>
+
+<select id="stylePrompt">
+
+<option>Realistis</option>
+
+<option>Cinematic</option>
+
+<option>iPhone Photography</option>
+
+<option>DSLR Portrait</option>
+
+<option>Fashion</option>
+
+<option>Anime</option>
+
+<option>Cyberpunk</option>
+
+<option>Fantasy</option>
+
+<option>Dark Moody</option>
+
+<option>Luxury</option>
+
+</select>
+
+</div>
+<h1>GENERATOR PROMPT</h1>
+
+<h2>BY AI</h2>
+
+<p>The Ultimate AI Detailer & Generator</p>
+
+</div>
+
+<div class="tabs">
+
+<button class="tab active">
+📝 App Deskripsi
+</button>
+
+<button class="tab">
+🖼 Generate Gambar
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>Analisis Gambar Detail</h3>
+
+<p>
+Unggah gambar untuk mendapatkan prompt yang sangat detail menggunakan AI.
+</p>
+
+<div id="drop-area">
+
+<input
+type="file"
+id="imageInput"
+accept="image/*"
+hidden>
+
+<div id="uploadBox">
+
+<div class="uploadIcon">
+⬆️
+</div>
+
+<h3>Klik atau Drag & Drop</h3>
+
+<p>JPG • PNG • WEBP</p>
+
+<button id="uploadBtn">
+Pilih Gambar
+</button>
+
+</div>
+
+</div>
+
+<img id="preview">
+
+</div>
+
+<div class="promptBox">
+
+<h3>Prompt Hasil AI</h3>
+
+<textarea
+id="promptResult"
+placeholder="Prompt akan muncul di sini..."
+></textarea>
+
+<button id="copyBtn">
+
+Copy Prompt
+
+</button>
+
+</div>
+
+<div class="negativeBox">
+
+<h3>Negative Prompt</h3>
+
+<textarea
+id="negativePrompt"
+placeholder="Negative prompt..."
+></textarea>
+
+</div>
+
+<div class="generate">
+
+<button id="generateBtn">
+
+🚀 Generate Prompt
+
+</button>
+
+</div>
+
+</div>
+
+<script src="config.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
